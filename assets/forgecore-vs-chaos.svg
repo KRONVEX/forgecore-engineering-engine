@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Without ForgeCore vs With ForgeCore v1.0 Comparison">
+  <rect x="2" y="2" width="1196" height="366" rx="16" fill="#090c12" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Card: Without ForgeCore -->
+  <rect x="24" y="24" width="564" height="322" rx="12" fill="#130e14" stroke="#7f1d1d" stroke-opacity="0.7" stroke-width="1.4"/>
+  <rect x="24" y="24" width="564" height="44" rx="12" fill="#2a1215"/>
+  <circle cx="48" cy="46" r="6" fill="#ef4444"/>
+  <text x="64" y="51" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#fca5a5">WITHOUT FORGECORE — Prompt-Only Agent Drift</text>
+
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" fill="#e2e8f0">
+    <text x="46" y="100" fill="#f87171" font-weight="700">✕  Silent Test &amp; Lint Cheating</text>
+    <text x="68" y="119" font-size="12" fill="#94a3b8">Adds .skip(), deletes assertions, weakens .eslintrc, or runs --no-verify</text>
+
+    <text x="46" y="152" fill="#f87171" font-weight="700">✕  Infinite Symptom-Patching Loops</text>
+    <text x="68" y="171" font-size="12" fill="#94a3b8">Retries broken assumptions 7+ times without questioning the architecture</text>
+
+    <text x="46" y="204" fill="#f87171" font-weight="700">✕  Breaking Contracts &amp; Staging Drift</text>
+    <text x="68" y="223" font-size="12" fill="#94a3b8">Deletes exported functions / .env keys; reviews unstaged working tree drift</text>
+
+    <text x="46" y="256" fill="#f87171" font-weight="700">✕  Hidden Web, Backend &amp; Flake Time-Bombs</text>
+    <text x="68" y="275" font-size="12" fill="#94a3b8">Await waterfalls, unbounded fetch/SQL, lazy LCP hero, waitForTimeout(2000)</text>
+
+    <text x="46" y="308" fill="#f87171" font-weight="700">✕  Compaction Amnesia &amp; Unchecked Prompt Bloat</text>
+    <text x="68" y="327" font-size="12" fill="#94a3b8">5k–25k token skill overhead; loses rulings &amp; active tasks on compaction</text>
+  </g>
+
+  <!-- Center VS Badge -->
+  <circle cx="600" cy="185" r="22" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="600" y="190" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="800" fill="#fbbf24">VS</text>
+
+  <!-- Right Card: With ForgeCore -->
+  <rect x="612" y="24" width="564" height="322" rx="12" fill="#0a1414" stroke="#059669" stroke-opacity="0.75" stroke-width="1.4"/>
+  <rect x="612" y="24" width="564" height="44" rx="12" fill="#063126"/>
+  <circle cx="636" cy="46" r="6" fill="#10b981"/>
+  <text x="652" y="51" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#6ee7b7">WITH FORGECORE v1.0 — Deterministic Harness</text>
+
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" fill="#e2e8f0">
+    <text x="634" y="100" fill="#34d399" font-weight="700">✓  Hard Anti-Cheat &amp; Config Protection</text>
+    <text x="656" y="119" font-size="12" fill="#94a3b8">PreToolUse blocks config edits &amp; --no-verify (Exit 2); fc guard blocks .skip/@ts-ignore</text>
+
+    <text x="634" y="152" fill="#34d399" font-weight="700">✓  Fresh Exit-0 Gate + 3-Fix Circuit Breaker</text>
+    <text x="656" y="171" font-size="12" fill="#94a3b8">fc task-done blocks until real command exits 0; trips breaker on 3rd failure</text>
+
+    <text x="634" y="204" fill="#34d399" font-weight="700">✓  Contract-Diff &amp; INDEX-Only Drift Catch</text>
+    <text x="656" y="223" font-size="12" fill="#94a3b8">Auto-flags removed exports/routes/.env keys &amp; staged-vs-working divergence</text>
+
+    <text x="634" y="256" fill="#34d399" font-weight="700">✓  22+ Rule Production Linter &amp; 6-Phase Verify</text>
+    <text x="656" y="275" font-size="12" fill="#94a3b8">Catches grouped waterfalls, unbounded I/O, any, LCP/A11y &amp; Playwright flakes in &lt;25ms</text>
+
+    <text x="634" y="308" fill="#34d399" font-weight="700">✓  &lt;650 Token Skill + Worktree Ledger + K8s Admission</text>
+    <text x="656" y="327" font-size="12" fill="#94a3b8">PreCompact snapshots + Ruling ADRs + safe stage-&gt;promote-&gt;.archive/ lifecycle</text>
+  </g>
+</svg>

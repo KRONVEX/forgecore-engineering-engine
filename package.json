@@ -1,0 +1,30 @@
+{
+  "name": "forgecore-engineering-engine",
+  "version": "1.0.0",
+  "description": "ForgeCore v1.0 — Zero-Dependency Principal Software Engineering & Agent Harness Engine (Risk-Tier Triage, 4 Iron Laws, Anti-Cheat Guards, Breaking-Contract Diff, 6-Phase Verification, Modern Web/Backend/Flake Auditor, Single-Door Hooks & K8s-Style Admission Controller).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "fc": "./scripts/cli.cjs",
+    "forgecore": "./scripts/cli.cjs"
+  },
+  "scripts": {
+    "test": "node tests/e2e-test.cjs",
+    "doctor": "node scripts/cli.cjs doctor",
+    "install-all": "node scripts/forgecore-install.cjs --all"
+  },
+  "dependencies": {},
+  "keywords": [
+    "software-engineering",
+    "agent-harness",
+    "tdd",
+    "verification",
+    "code-review",
+    "modern-web",
+    "playwright",
+    "hooks",
+    "zero-dependency"
+  ]
+}

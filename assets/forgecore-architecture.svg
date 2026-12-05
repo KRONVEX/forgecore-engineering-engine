@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="ForgeCore 6-Pillar Deterministic Engineering Architecture">
+  <defs>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1e293b"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="496" rx="16" fill="#090c12" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="496" rx="16" fill="url(#dots)"/>
+
+  <!-- Header -->
+  <text x="36" y="38" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#f59e0b">FORGECORE END-TO-END DETERMINISTIC ENGINEERING PIPELINE</text>
+  <text x="1164" y="38" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#64748b">0 External Dependencies · Cross-Platform Node.js</text>
+
+  <!-- Stage 1: Top Risk-Proportional Triage Bar -->
+  <rect x="36" y="58" width="1128" height="72" rx="12" fill="#111827" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="58" y="84" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">STAGE 1 · RISK-PROPORTIONAL TRIAGE (fc triage)</text>
+  <text x="58" y="108" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#cbd5e1">Classifies diff &amp; paths automatically before coding so agents never over-ceremonialize typos or under-verify migrations.</text>
+  <!-- Tier Chips -->
+  <rect x="820" y="76" width="76" height="34" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="858" y="98" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#34d399">Tier 0</text>
+  <rect x="906" y="76" width="76" height="34" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1"/>
+  <text x="944" y="98" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7dd3fc">Tier 1</text>
+  <rect x="992" y="76" width="76" height="34" rx="8" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="1030" y="98" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#fbbf24">Tier 2</text>
+  <rect x="1078" y="76" width="70" height="34" rx="8" fill="#450a0a" stroke="#f87171" stroke-width="1"/>
+  <text x="1113" y="98" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#fca5a5">Tier 3</text>
+
+  <!-- Orthogonal Connectors from Stage 1 down to 3 Engine Pillars -->
+  <path d="M 216 130 L 216 164" stroke="#f59e0b" stroke-width="1.8" fill="none" marker-end="url(#arrowAmber)"/>
+  <path d="M 600 130 L 600 164" stroke="#38bdf8" stroke-width="1.8" fill="none" marker-end="url(#arrowCyan)"/>
+  <path d="M 984 130 L 984 164" stroke="#10b981" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+
+  <!-- Pillar A: Design, Ledger & Execution Discipline -->
+  <rect x="36" y="170" width="360" height="222" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.4"/>
+  <rect x="36" y="170" width="360" height="36" rx="12" fill="#1e293b"/>
+  <text x="54" y="193" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#fbbf24">PILLAR A · LEDGER &amp; DESIGN GATES</text>
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#cbd5e1">
+    <text x="54" y="230">• fc plan-check &lt;SPEC.md&gt;</text>
+    <text x="68" y="248" fill="#94a3b8" font-size="11">Scope, criteria, verify cmd, rollback, 0 TBDs</text>
+    <text x="54" y="274">• fc task-start / task-done</text>
+    <text x="68" y="292" fill="#94a3b8" font-size="11">Requires fresh EXIT 0 · 3-Fix Circuit Breaker</text>
+    <text x="54" y="318">• fc ruling &amp; fc checkpoint</text>
+    <text x="68" y="336" fill="#94a3b8" font-size="11">Compaction-proof progress.md + ADR log</text>
+    <text x="54" y="362">• Git Worktree Isolation</text>
+    <text x="68" y="380" fill="#94a3b8" font-size="11">realpathSync + git-dir vs git-common-dir</text>
+  </g>
+
+  <!-- Pillar B: Deterministic Quality, Security & Performance Gates -->
+  <rect x="420" y="170" width="360" height="222" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="420" y="170" width="360" height="36" rx="12" fill="#0c2538"/>
+  <text x="438" y="193" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">PILLAR B · STATIC &amp; VERIFY GATES</text>
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#cbd5e1">
+    <text x="438" y="230">• fc guard (Anti-Cheat)</text>
+    <text x="452" y="248" fill="#94a3b8" font-size="11">.skip/.only, deleted tests, @ts-ignore, stubs</text>
+    <text x="438" y="274">• fc contract-diff (Breaking APIs)</text>
+    <text x="452" y="292" fill="#94a3b8" font-size="11">JS/TS/Py exports, routes, package.json, .env</text>
+    <text x="438" y="318">• fc audit (22+ Production Rules)</text>
+    <text x="452" y="336" fill="#94a3b8" font-size="11">Waterfalls, barrels, any, LCP, A11y, SQL, flakes</text>
+    <text x="438" y="362">• fc verify &amp; fc review-pack</text>
+    <text x="452" y="380" fill="#94a3b8" font-size="11">6-Phase runner + BASE..HEAD + INDEX-only drift</text>
+  </g>
+
+  <!-- Pillar C: Single-Door Hooks & Safe Self-Learning -->
+  <rect x="804" y="170" width="360" height="222" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="804" y="170" width="360" height="36" rx="12" fill="#063126"/>
+  <text x="822" y="193" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" fill="#34d399">PILLAR C · HOOKS &amp; ADMISSION</text>
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#cbd5e1">
+    <text x="822" y="230">• PreToolUse Blockers (Exit 2)</text>
+    <text x="836" y="248" fill="#94a3b8" font-size="11">Config Protection + --no-verify / force-push</text>
+    <text x="822" y="274">• PostToolUse -&gt; Stop Batching</text>
+    <text x="836" y="292" fill="#94a3b8" font-size="11">&lt;5ms dirty accumulator -&gt; 1 scoped Stop check</text>
+    <text x="822" y="318">• PreCompact &amp; SessionStart</text>
+    <text x="836" y="336" fill="#94a3b8" font-size="11">Auto-checkpoint + fail-open profile flags</text>
+    <text x="822" y="362">• fc stage -&gt; fc promote -&gt; .archive/</text>
+    <text x="836" y="380" fill="#94a3b8" font-size="11">K8s admission + opportunity-relative pruning</text>
+  </g>
+
+  <!-- Connectors down to Output Ship Bar -->
+  <path d="M 216 392 L 216 420" stroke="#10b981" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+  <path d="M 600 392 L 600 420" stroke="#10b981" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+  <path d="M 984 392 L 984 420" stroke="#10b981" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+
+  <!-- Bottom Verified Production Ship Strip -->
+  <rect x="36" y="426" width="1128" height="48" rx="10" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.8" stroke-width="1.4"/>
+  <text x="600" y="455" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#ecfdf5">VERIFIED PRODUCTION SHIP · Fresh Exit-0 Evidence · Expand-Contract Migrations · Rollback Plan · 16 AI Platforms</text>
+</svg>

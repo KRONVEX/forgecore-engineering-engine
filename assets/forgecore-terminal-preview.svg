@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="ForgeCore CLI Terminal Output Preview">
+  <rect x="2" y="2" width="1196" height="406" rx="16" fill="#090c12" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Terminal Window: Triage + Guard + Contract-Diff -->
+  <rect x="22" y="22" width="568" height="366" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="22" y="22" width="568" height="34" rx="12" fill="#161b22"/>
+  <circle cx="44" cy="39" r="5.5" fill="#f85149"/>
+  <circle cx="62" cy="39" r="5.5" fill="#d29922"/>
+  <circle cx="80" cy="39" r="5.5" fill="#3fb950"/>
+  <text x="306" y="43" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#8b949e">fc triage · fc guard · fc contract-diff</text>
+
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12.2">
+    <text x="40" y="82" fill="#58a6ff">$ node scripts/cli.cjs triage</text>
+    <text x="40" y="103" fill="#fbbf24" font-weight="700">[ForgeCore Triage] Tier 2 — High-Risk | One-Way Door</text>
+    <text x="40" y="122" fill="#cbd5e1">  Scope: 2 file(s) · Signals: auth-security, db-schema</text>
+    <text x="40" y="141" fill="#94a3b8">  Gates: SPEC + plan-check · contract-diff · Rollback</text>
+
+    <text x="40" y="174" fill="#58a6ff">$ node scripts/cli.cjs guard</text>
+    <text x="40" y="195" fill="#f87171" font-weight="700">[ForgeCore Guard] FAIL (3 blocking / 3 total)</text>
+    <text x="40" y="214" fill="#fca5a5">  [P0] TEST_SKIP tests/auth.test.ts:14 — .skip() cheat</text>
+    <text x="40" y="233" fill="#fca5a5">  [P0] TS_SUPPRESS src/jwt.ts:42 — @ts-ignore banned</text>
+    <text x="40" y="252" fill="#fde68a">  [P1] PROTECTED_CONFIG_MODIFIED .eslintrc.json:1</text>
+
+    <text x="40" y="285" fill="#58a6ff">$ node scripts/cli.cjs contract-diff --base main</text>
+    <text x="40" y="306" fill="#f87171" font-weight="700">[ForgeCore Contract-Diff] BREAKING (base: main)</text>
+    <text x="40" y="325" fill="#fca5a5">  [BREAKING] src/api.ts — removed fn:legacyLogin</text>
+    <text x="40" y="344" fill="#fca5a5">  [BREAKING] .env.example — removed env:JWT_SECRET</text>
+    <text x="40" y="363" fill="#34d399">  [CHANGED]  src/api.ts — createUser(name, role)</text>
+  </g>
+
+  <!-- Right Terminal Window: Static Audit + 6-Phase Verify -->
+  <rect x="610" y="22" width="568" height="366" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="610" y="22" width="568" height="34" rx="12" fill="#161b22"/>
+  <circle cx="632" cy="39" r="5.5" fill="#f85149"/>
+  <circle cx="650" cy="39" r="5.5" fill="#d29922"/>
+  <circle cx="668" cy="39" r="5.5" fill="#3fb950"/>
+  <text x="894" y="43" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#8b949e">fc audit · fc verify (6-Phase Loop)</text>
+
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12.2">
+    <text x="628" y="82" fill="#58a6ff">$ node scripts/cli.cjs audit ./src</text>
+    <text x="628" y="103" fill="#fbbf24" font-weight="700">[ForgeCore Audit] FAIL | Score: 34/100 | P0=1 P1=5</text>
+    <text x="628" y="122" fill="#fca5a5">  [P0] (security) INSECURE_RANDOM src/tok.ts:7</text>
+    <text x="628" y="141" fill="#fde68a">  [P1] (web-perf) ASYNC_WATERFALL src/dash.tsx:3</text>
+    <text x="628" y="160" fill="#94a3b8">       3 independent awaits -&gt; Promise.all([...])</text>
+    <text x="628" y="179" fill="#fde68a">  [P1] (reliability) UNBOUNDED_FETCH src/dash.tsx:5</text>
+    <text x="628" y="198" fill="#fde68a">  [P1] (a11y) NON_SEMANTIC_CLICKABLE &lt;div onClick&gt;</text>
+
+    <text x="628" y="232" fill="#58a6ff">$ node scripts/cli.cjs verify</text>
+    <text x="628" y="253" fill="#34d399" font-weight="700">[ForgeCore Verify] PASS (0 failed phases)</text>
+    <text x="628" y="274" fill="#34d399">  [PASS   ] build      (412ms)</text>
+    <text x="628" y="293" fill="#34d399">  [PASS   ] types      (680ms)</text>
+    <text x="628" y="312" fill="#34d399">  [PASS   ] lint       (215ms)</text>
+    <text x="628" y="331" fill="#34d399">  [PASS   ] tests      (940ms · 16 passed, 0 skipped)</text>
+    <text x="628" y="350" fill="#34d399">  [PASS   ] guard      (0 suppressions, 0 cheats)</text>
+    <text x="628" y="369" fill="#34d399">  [PASS   ] contracts  (0 breaking · 0 INDEX drift)</text>
+  </g>
+</svg>
